@@ -1,0 +1,7 @@
+# CMake generation dependency list for this directory.
+C:/Dev/school/CSC122/StudentClassInClass/build/_deps/catch2-src/CMake/CatchConfigOptions.cmake
+C:/Dev/school/CSC122/StudentClassInClass/build/_deps/catch2-src/CMakeLists.txt
+C:/Program Files/CMake/share/cmake-4.0/Modules/CMakeDependentOption.cmake
+C:/Program Files/CMake/share/cmake-4.0/Modules/CMakePackageConfigHelpers.cmake
+C:/Program Files/CMake/share/cmake-4.0/Modules/GNUInstallDirs.cmake
+C:/Program Files/CMake/share/cmake-4.0/Modules/WriteBasicConfigVersionFile.cmake

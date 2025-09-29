@@ -1,0 +1,3 @@
+C:/Dev/school/CSC122/StudentClassInClass/build/_deps/catch2-subbuild/CMakeFiles/catch2-populate.dir
+C:/Dev/school/CSC122/StudentClassInClass/build/_deps/catch2-subbuild/CMakeFiles/ALL_BUILD.dir
+C:/Dev/school/CSC122/StudentClassInClass/build/_deps/catch2-subbuild/CMakeFiles/ZERO_CHECK.dir

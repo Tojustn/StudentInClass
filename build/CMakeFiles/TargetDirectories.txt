@@ -1,0 +1,6 @@
+C:/Dev/school/CSC122/StudentClassInClass/build/CMakeFiles/main.dir
+C:/Dev/school/CSC122/StudentClassInClass/build/CMakeFiles/ALL_BUILD.dir
+C:/Dev/school/CSC122/StudentClassInClass/build/CMakeFiles/ZERO_CHECK.dir
+C:/Dev/school/CSC122/StudentClassInClass/build/_deps/catch2-build/CMakeFiles/ALL_BUILD.dir
+C:/Dev/school/CSC122/StudentClassInClass/build/_deps/catch2-build/src/CMakeFiles/Catch2.dir
+C:/Dev/school/CSC122/StudentClassInClass/build/_deps/catch2-build/src/CMakeFiles/Catch2WithMain.dir

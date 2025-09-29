@@ -1,0 +1,10 @@
+^C:\DEV\SCHOOL\CSC122\STUDENTCLASSINCLASS\BUILD\_DEPS\CATCH2-SUBBUILD\CMAKEFILES\9286E17EC80ECA099A438836FBAE68C4\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SC:/Dev/school/CSC122/StudentClassInClass/build/_deps/catch2-subbuild -BC:/Dev/school/CSC122/StudentClassInClass/build/_deps/catch2-subbuild --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file C:/Dev/school/CSC122/StudentClassInClass/build/_deps/catch2-subbuild/catch2-populate.sln
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

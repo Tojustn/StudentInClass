@@ -1,0 +1,46 @@
+{
+	"sources" : 
+	[
+		{
+			"file" : "C:/Dev/school/CSC122/StudentClassInClass/build/_deps/catch2-subbuild/CMakeFiles/catch2-populate"
+		},
+		{
+			"file" : "C:/Dev/school/CSC122/StudentClassInClass/build/_deps/catch2-subbuild/CMakeFiles/9286e17ec80eca099a438836fbae68c4/catch2-populate.rule"
+		},
+		{
+			"file" : "C:/Dev/school/CSC122/StudentClassInClass/build/_deps/catch2-subbuild/CMakeFiles/f8f795fef80503f91e91325f2512a25f/catch2-populate-complete.rule"
+		},
+		{
+			"file" : "C:/Dev/school/CSC122/StudentClassInClass/build/_deps/catch2-subbuild/CMakeFiles/30dbaba0c3fcdf7bddee6c302ea7452c/catch2-populate-build.rule"
+		},
+		{
+			"file" : "C:/Dev/school/CSC122/StudentClassInClass/build/_deps/catch2-subbuild/CMakeFiles/30dbaba0c3fcdf7bddee6c302ea7452c/catch2-populate-configure.rule"
+		},
+		{
+			"file" : "C:/Dev/school/CSC122/StudentClassInClass/build/_deps/catch2-subbuild/CMakeFiles/30dbaba0c3fcdf7bddee6c302ea7452c/catch2-populate-download.rule"
+		},
+		{
+			"file" : "C:/Dev/school/CSC122/StudentClassInClass/build/_deps/catch2-subbuild/CMakeFiles/30dbaba0c3fcdf7bddee6c302ea7452c/catch2-populate-install.rule"
+		},
+		{
+			"file" : "C:/Dev/school/CSC122/StudentClassInClass/build/_deps/catch2-subbuild/CMakeFiles/30dbaba0c3fcdf7bddee6c302ea7452c/catch2-populate-mkdir.rule"
+		},
+		{
+			"file" : "C:/Dev/school/CSC122/StudentClassInClass/build/_deps/catch2-subbuild/CMakeFiles/30dbaba0c3fcdf7bddee6c302ea7452c/catch2-populate-patch.rule"
+		},
+		{
+			"file" : "C:/Dev/school/CSC122/StudentClassInClass/build/_deps/catch2-subbuild/CMakeFiles/30dbaba0c3fcdf7bddee6c302ea7452c/catch2-populate-test.rule"
+		},
+		{
+			"file" : "C:/Dev/school/CSC122/StudentClassInClass/build/_deps/catch2-subbuild/CMakeFiles/30dbaba0c3fcdf7bddee6c302ea7452c/catch2-populate-update.rule"
+		}
+	],
+	"target" : 
+	{
+		"labels" : 
+		[
+			"catch2-populate"
+		],
+		"name" : "catch2-populate"
+	}
+}
